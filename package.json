@@ -1,0 +1,57 @@
+{
+  "name": "pi-worktree-flow",
+  "version": "0.1.0",
+  "description": "Multi-repository Git Worktree orchestration, scoped Pi workers, and a background task dashboard",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "git-worktree",
+    "multi-repository",
+    "coding-agent"
+  ],
+  "files": [
+    "index.ts",
+    "core.ts",
+    "workspace.ts",
+    "worker.ts",
+    "tasks.ts",
+    "tasks-ui.ts",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "docs/images",
+    "scripts"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "image": "https://raw.githubusercontent.com/TY-ang/pi-worktree-flow/main/docs/images/tasks-worktrees.png"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test --experimental-strip-types test/*.test.ts",
+    "package:check": "npm pack --dry-run",
+    "prepublishOnly": "npm test"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "TY-ang",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TY-ang/pi-worktree-flow.git"
+  },
+  "homepage": "https://github.com/TY-ang/pi-worktree-flow#readme",
+  "bugs": {
+    "url": "https://github.com/TY-ang/pi-worktree-flow/issues"
+  }
+}
